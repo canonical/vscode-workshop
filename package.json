@@ -307,6 +307,6 @@
     "serialize-javascript": "^7.0.6"
   },
   "dependencies": {
-    "ws": "^8.21.0"
+    "ws": "^8.23.0"
   }
 }
